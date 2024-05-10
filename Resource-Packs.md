@@ -8,11 +8,11 @@
 ![test tile texture](https://github.com/sisby-folk/antique-atlas/blob/1.20/src/main/resources/assets/antique_atlas/textures/atlas/tile/test.png?raw=true) ![square plateau texture](https://github.com/sisby-folk/antique-atlas/blob/1.20/src/main/resources/assets/antique_atlas/textures/atlas/tile/base/plateau_square.png?raw=true) ![savanna house](https://github.com/sisby-folk/antique-atlas/blob/1.20/src/main/resources/assets/antique_atlas/textures/atlas/tile/structure/village/savanna/small_house.png?raw=true) ![nether bridge crossing](https://github.com/sisby-folk/antique-atlas/blob/1.20/src/main/resources/assets/antique_atlas/textures/atlas/tile/structure/fortress/nether/nether_fortress_bridge_crossing.png?raw=true)
 
 Tiles are in an autotile-like format.<br/>
-It is split into 24 8x8px "subtiles", each being drawn when in a specific configuration with tiling and nontiling neighbour textures:
+They're split into 8x8 "subtiles", each being drawn depending on which of the neighbouring textures are "tiling" to them:
 
 ![autotile guide](https://github.com/sisby-folk/antique-atlas/assets/55819817/92ebcd3e-b189-429a-9ad0-667bc26a0ed6)
 
-The top left 4 subtiles are used for tight outer corners, the top right 4 used for inner corners, and the bottom 16 are used for larger contiguous areas.<br/>
+The top left subtiles are used for tight outer corners, the top right used for inner corners, and the bottom subtiles are used for larger contiguous areas.<br/>
 Because of this, the center 4 tiles must tile to themselves in order for the texture to appear without seams - this is often achieved by leaving it almost blank as above.
 
 #### Metafile
