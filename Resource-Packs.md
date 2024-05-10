@@ -132,9 +132,9 @@ These will be used when the terrain is at Y <73, <83, <98, <113, and above respe
 
 > `assets/namespace/atlas/structure/piece/type/path.json` for structure pieces of type `namespace:path`
 
-> `assets/namespace/atlas/structure/piece/jigsaw/single/path.json` for jigsaw pieces with single ID`namespace:path`
+> `assets/namespace/atlas/structure/piece/jigsaw/single/path.json` for single jigsaw piece `namespace:path`
 
-> `assets/namespace/atlas/structure/piece/jigsaw/feature/path.json` jigsaw pieces with feature ID `namespace:path`
+> `assets/namespace/atlas/structure/piece/jigsaw/feature/path.json` for feature jigsaw piece `namespace:path`
 
 ### Tiles (Structure Tile Providers)
 
