@@ -157,8 +157,8 @@ Instead of elevation, structures instead have a variety of identified "Chunk Mat
 | ID      | Behavior      |
 | ------------- | ------------- |
 | center | always shown, at the center of the object's bounding box. Used when no matcher is specified. |
-| center_above_ground | only shown if the center of the box is above the ground. |
-| center_top_above_ground | only shown if the top of the box is above the ground. |
+| center_above_ground | only shown if the center of the box is above sea level. |
+| center_top_above_ground | only shown if the top of the box is above sea level. |
 | center_horizontal | only shown if the box is longer horizontally |
 | center_vertical | only shown if the box is longer vertically |
 | bridge_horizontal | only shown if multiple chunks are spanned horizontally, over all those chunks. |
