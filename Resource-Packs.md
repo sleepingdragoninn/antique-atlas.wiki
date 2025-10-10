@@ -147,7 +147,7 @@ These will be used when the terrain is at Y <73, <83, <98, <113, and above respe
 }
 ```
 
-Structures are provided a `priotity` field, which determines how whether they should appear on top of other structures if they appear in the same chunk.<br/>
+Structures are provided a `priority` field, which determines how whether they should appear on top of other structures if they appear in the same chunk.<br/>
 Lower is more important.
 
 Like biomes, structures use the `textures` field in the same manner for tile textures.
